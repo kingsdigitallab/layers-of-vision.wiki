@@ -7,6 +7,7 @@ These collection of documents aims to support editors adding and editing content
 1. [Markdown](#1-markdown)
 2. [Front matter metadata explained](#2-front-matter-metadata-explained)
 3. [Content](#3-content)
+4. [Styling text in the content section with markdown](#4-styling-text-in-the-content-section-with-markdown)
 
 ### 1. Markdown
 
@@ -48,7 +49,11 @@ This is an example of a text written by [KDL](https://kdl.kcl.ac.uk) in markdown
 
 The front matter may vary from page to page. Its metadata are used to handle different information, it can affect functionality as well as display.
 
-A contextual page
+A contextual page might only have a couple of fields, for instance `title` and `permalink`, where `title` is the title that will be displayed both on the rendered page and in the `<meta>` attribute under the hood, and `permalink` will be the url to refer to the page.
+
+More elaborate pages have more custom metadata that are used to _assemble_ the layout.
+
+Below is a list of all metadata on an artist page with a note on what fields are required, what optional, what content they accept and their functionality.
 
 * `firstname` - required: First name of the artist
 * `lastName` - required: Last name of the artist
@@ -73,3 +78,15 @@ A contextual page
 ### 3. Content
 
 Anything added after the front matter, after the three dashes, it's considered "content".
+
+This section can contain both markdown and html tags to style the text and add links.
+
+### 4. Styling text in the content section with markdown
+
+* A single `#` denotes a `<h1>` heading. It shouldn't be needed since all `<h1>`s are dynamically generated.
+* A `##` denotes a `<h2>` heading.
+* A `###` denotes a `<h3>` heading and so on.
+* To separate paragraphs leave a blank line.
+* **Bold**: enclose the desired word or paragraph between double stars (asterisks), two at the start, two at the end. E.g., `The word **bold** will be **bold**` = The word **bold** will be **bold**.
+* _Italic_: enclose the desired word or paragraph between a single underscore, one at the start, one at the end. E.g., `I am _Italic_` = I am _Italic_.
+* Link: to convert a string to a link enclose the text in square brackets and the url between round parenthesis right after. E.g., `[text acts as link](https://layersofvision.org/)` = [text acts as link](https://layersofvision.org/).

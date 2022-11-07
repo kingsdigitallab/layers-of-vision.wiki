@@ -4,7 +4,7 @@ These collection of documents aims to support editors adding and editing content
 
 ## Table of Contents
 
-1. Markdown
+1. [Markdown](#1-markdown)
 2. Front matter metadata explained
 
 ### 1. Markdown

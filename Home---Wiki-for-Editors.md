@@ -1,11 +1,11 @@
 Welcome to the Layers of Vision wiki.
 
-These collection of documents aims to support editors adding and editing content for the [layersofvision.org](https://layersofvision.org/>) site.
+These collection of documents aims to support editors adding and editing content for the [layersofvision.org](https://layersofvision.org/) site.
 
 ## Table of Contents
 
 1. [Markdown](#1-markdown)
-2. [Front matter metadata explained](#2-fron-matter-metadata-explained)
+2. [Front matter metadata explained](#2-front-matter-metadata-explained)
 
 ### 1. Markdown
 

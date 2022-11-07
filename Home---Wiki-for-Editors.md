@@ -9,7 +9,7 @@ These collection of documents aims to support editors adding and editing content
 
 ### 1. Markdown
 
-Files ending with .md are in [markdown format](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax>), a simple text-based notation to format the body of your document for the web. Most of the
+Files ending with .md are in [markdown format](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), a simple text-based notation to format the body of your document for the web. Most of the
 content of the site is encoded using markdown files as they are easy for non-developers to edit. Editors can ignore other types of files.
 
 The **Front-matter** is an optional section at the beginning of the file used to define metadata associated with the document, like the title of the document, other metadata and, in some cases sections of the page. The Front matter starts and ends with a line consisting of three dashes (---).

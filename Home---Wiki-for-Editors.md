@@ -6,6 +6,7 @@ These collection of documents aims to support editors adding and editing content
 
 1. [Markdown](#1-markdown)
 2. [Front matter metadata explained](#2-front-matter-metadata-explained)
+3. [Content](#3-content)
 
 ### 1. Markdown
 
@@ -45,6 +46,10 @@ This is an example of a text written by [KDL](https://kdl.kcl.ac.uk) in markdown
 
 ### 2. Front matter metadata explained
 
+The front matter may vary from page to page. Its metadata are used to handle different information, it can affect functionality as well as display.
+
+A contextual page
+
 * `firstname` - required: First name of the artist
 * `lastName` - required: Last name of the artist
 * `artistWeb` - optional: the url of the artist's website
@@ -52,6 +57,9 @@ This is an example of a text written by [KDL](https://kdl.kcl.ac.uk) in markdown
 * `workImage` - required: link to the image of the work. It needs to be uploaded in the artists folder following this path: https://github.com/kingsdigitallab/layers-of-vision/tree/design/frontend/assets/img/artists
 * `altText` - required: alt text to describe the artwork image added in the previous field
 * `workImage2`, `workImage3`, `altText2`, `altText3` - optional: if more than one image is present to show the artwork, two more images can be added in the same way as the previous fields for the image and the alt text
+* `workVideoMp4` - optional: If there is a video to be displayed on the artist page, this is the field where the full url of the video file should go if the format is **MP4**
+* `workVideoWebm` - optional: If there is a video to be displayed on the artist page, this is the field where the full url of the video file should go if the format is **WEBM**
+* `workVideoCaption` - optional: If there is a video on the page, this is the field to host a caption for it
 * `workTitle` - required: The title of the artwork
 * `year` - required: The year the artwork was created
 * `workType` - required: The material description of the artwork. E.g., Installation of 3D prints and scaffolding
@@ -61,3 +69,7 @@ This is an example of a text written by [KDL](https://kdl.kcl.ac.uk) in markdown
 * `transcriptLink` - optional: if there is an audio recording embedded on the page and a trascript is made available, this is where the **full url** of the transcript file should be added (likely in this repository).
 * `order` - required: This value determines the order in which the artists are displayed on the 'Artists' page and the order in which a user can navigate through them using the 'prev' and 'next' buttons. **DO NOT EDIT** unless the order needs changing.
 * `teams` - required: This field groups the different categories of people. At the moment the only team is `artists`. **DO NOT EDIT** - Removing or changing the team will prevent the page from displaying correctly on the list of artists and it will break the prev/next navigation.
+
+### 3. Content
+
+Anything added after the front matter, after the three dashes, it's considered "content".

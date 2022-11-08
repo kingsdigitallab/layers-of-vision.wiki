@@ -60,7 +60,7 @@ Below is a list of all metadata on an artist page with a note on what fields are
 * `lastName` - required: Last name of the artist
 * `artistWeb` - optional: the url of the artist's website
 * `artistInsta` - optional: Instagram handle
-* `workImage` - required: link to the image of the work. It needs to be uploaded in the artists folder following this path: https://github.com/kingsdigitallab/layers-of-vision/tree/design/frontend/assets/img/artists
+* `workImage` - required: link to the image of the work. It needs to be uploaded in the artists folder following this path: https://github.com/kingsdigitallab/layers-of-vision/tree/develop/frontend/assets/img/artists
 * `altText` - required: alt text to describe the artwork image added in the previous field
 * `workImage2`, `workImage3`, `altText2`, `altText3` - optional: if more than one image is present to show the artwork, two more images can be added in the same way as the previous fields for the image and the alt text
 * `workVideoMp4` - optional: If there is a video to be displayed on the artist page, this is the field where the full url of the video file should go if the format is **MP4**

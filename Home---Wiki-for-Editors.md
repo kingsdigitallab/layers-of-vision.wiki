@@ -8,6 +8,7 @@ These collection of documents aims to support editors adding and editing content
 2. [Front matter metadata explained](#2-front-matter-metadata-explained)
 3. [Content](#3-content)
 4. [Styling text in the content section with markdown](#4-styling-text-in-the-content-section-with-markdown)
+5. [List of pages with links to edit](#5-list-of-pages-with-links-to-edit)
 
 ### 1. Markdown
 
@@ -90,3 +91,12 @@ This section can contain both markdown and html tags to style the text and add l
 * **Bold**: enclose the desired word or paragraph between double stars (asterisks), two at the start, two at the end. E.g., `The word **bold** will be **bold**` = The word **bold** will be **bold**.
 * _Italic_: enclose the desired word or paragraph between a single underscore, one at the start, one at the end. E.g., `I am _Italic_` = I am _Italic_.
 * Link: to convert a string to a link enclose the text in square brackets and the url between round parenthesis right after. E.g., `[text acts as link](https://layersofvision.org/)` = [text acts as link](https://layersofvision.org/).
+
+### 5. List of pages with links to edit
+
+Click 'Edit' to change content on any of the pages below.
+
+* [Homepage](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/index.md)
+* [The Exhibition](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/exhibition/index.md)
+* [The individual artist pages](https://github.com/kingsdigitallab/layers-of-vision/tree/develop/frontend/people)
+* [Visitors info](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/visitors/index.md)

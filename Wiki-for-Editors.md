@@ -61,7 +61,7 @@ Below is a list of all metadata on an artist page with a note on what fields are
 
 * `firstname` - required: First name of the artist
 * `lastName` - required: Last name of the artist
-* `artistWeb` - optional: the url of the artist's website. Domain name only, no https:// prefix required. Eg. kcl.ac.uk or www.mypersonalsite.com.
+* `artistWeb` - optional: the url of the artist's website. Domain name only, no https:// prefix required. Eg. kcl.ac.uk or [www.mypersonalsite.com]().
 * `artistInsta` - optional: Instagram handle (no @ - only the username)
 * `artistTwitter` - optional: Twitter handle (no @ - only the username)
 * `workImage` - optional: link to the image of the work, realtive path. Eg. /assets/img/artists/name-of-the-image.jpg. The image needs to be uploaded beforehand in the artists folder following this path: https://github.com/kingsdigitallab/layers-of-vision/tree/develop/frontend/assets/img/artists

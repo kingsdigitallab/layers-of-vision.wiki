@@ -105,6 +105,5 @@ Click 'Edit' to change content on any of the pages below.
 * [The individual artist pages](https://github.com/kingsdigitallab/layers-of-vision/tree/develop/frontend/people)
 * [Visitors info](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/visitors/index.md)
 * [Terms and Conditions](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/terms-and-conditions/index.md)
-* [Privacy Policy](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/privacy-policy/index.md)
 * [Cookies](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/cookies/index.md)
 * [Accessibility](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/accessibility/index.md)

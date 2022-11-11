@@ -64,7 +64,7 @@ Below is a list of all metadata on an artist page with a note on what fields are
 * `artistWeb` - optional: the url of the artist's website. Domain name only, no https:// prefix required. Eg. kcl.ac.uk or [www.mypersonalsite.com]().
 * `artistInsta` - optional: Instagram handle (no @ - only the username)
 * `artistTwitter` - optional: Twitter handle (no @ - only the username)
-* `workImage` - optional: link to the image of the work, realtive path. Eg. /assets/img/artists/name-of-the-image.jpg. The image needs to be uploaded beforehand in the artists folder following this path: https://github.com/kingsdigitallab/layers-of-vision/tree/develop/frontend/assets/img/artists
+* `workImage` - optional: link to the image of the work, realtive path. Eg. /assets/img/artists/name-of-the-image.jpg. The image needs to be uploaded beforehand in the artists folder following this path: https://github.com/kingsdigitallab/layers-of-vision/tree/main/frontend/assets/img/artists
 * `altText` - optional: alt text to describe the artwork image added in the previous field
 * `workImage2`, `workImage3`, `workImage4`, `altText2`, `altText3`, `altText4` - optional: if more than one image is present to show the artwork, three more images can be added in the same way as the previous fields for the image and the alt text
 * `workVideoMp4` - optional: If there is a video to be displayed on the artist page, this is the field where the full url of the video file should go if the format is **MP4**
@@ -100,10 +100,10 @@ This section can contain both markdown and html tags to style the text and add l
 
 Click 'Edit' to change content on any of the pages below.
 
-* [Homepage](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/index.md)
-* [The Exhibition](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/exhibition/index.md)
-* [The individual artist pages](https://github.com/kingsdigitallab/layers-of-vision/tree/develop/frontend/people)
-* [Visitors info](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/visitors/index.md)
-* [Terms and Conditions](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/terms-and-conditions/index.md)
-* [Cookies](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/cookies/index.md)
-* [Accessibility](https://github.com/kingsdigitallab/layers-of-vision/blob/develop/frontend/accessibility/index.md)
+* [Homepage](https://github.com/kingsdigitallab/layers-of-vision/blob/main/frontend/index.md)
+* [The Exhibition](https://github.com/kingsdigitallab/layers-of-vision/blob/main/frontend/exhibition/index.md)
+* [The individual artist pages](https://github.com/kingsdigitallab/layers-of-vision/tree/main/frontend/people)
+* [Visitors info](https://github.com/kingsdigitallab/layers-of-vision/blob/main/frontend/visitors/index.md)
+* [Terms and Conditions](https://github.com/kingsdigitallab/layers-of-vision/blob/main/frontend/terms-and-conditions/index.md)
+* [Cookies](https://github.com/kingsdigitallab/layers-of-vision/blob/main/frontend/cookies/index.md)
+* [Accessibility](https://github.com/kingsdigitallab/layers-of-vision/blob/main/frontend/accessibility/index.md)

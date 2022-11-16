@@ -6,9 +6,10 @@ These collection of documents aims to support editors adding and editing content
 
 1. [Markdown](#1-markdown)
 2. [Front matter metadata explained](#2-front-matter-metadata-explained)
-3. [Content](#3-content)
-4. [Styling text in the content section with markdown](#4-styling-text-in-the-content-section-with-markdown)
-5. [List of pages with links to edit](#5-list-of-pages-with-links-to-edit)
+3. [Special characters and formatting](#3-special-characters-and-formatting)
+4. [Content](#4-content)
+5. [Styling text in the content section with markdown](#5-styling-text-in-the-content-section-with-markdown)
+6. [List of pages with links to edit](#6-list-of-pages-with-links-to-edit)
 
 ## 1. Markdown
 
@@ -80,13 +81,20 @@ Below is a list of all metadata on an artist page with a note on what fields are
 * `order` - required: This value determines the order in which the artists are displayed on the 'Artists' page and the order in which a user can navigate through them using the 'prev' and 'next' buttons. **DO NOT EDIT** unless the order needs changing.
 * `teams` - required: This field groups the different categories of people. At the moment the only team is `artists`. **DO NOT EDIT** - Removing or changing the team will prevent the page from displaying correctly on the list of artists and it will break the prev/next navigation.
 
-## 3. Content
+## 3. Special characters and formatting
+
+When adding content to the front matter attributes:
+
+* make sure there is a blank space between the semicolon after the attribute name and the content. E.g., `workSize: 30 x 30 cm` and **not** `workSize:30 x 30 cm`
+* avoid semicolon in the content. The semicolon is the separator that identifies the attribute name (e.g., `workSize`) from its value (e.g., `30 x 30 cm`) - If more semicolons are present in the content, the script will break and the page will not be built.
+
+## 4. Content
 
 Anything added after the front matter, after the three dashes, it's considered "content".
 
 This section can contain both markdown and html tags to style the text and add links.
 
-## 4. Styling text in the content section with markdown
+## 5. Styling text in the content section with markdown
 
 * A single `#` denotes a `<h1>` heading. It shouldn't be needed since all `<h1>`s are dynamically generated.
 * A `##` denotes a `<h2>` heading.
@@ -96,7 +104,7 @@ This section can contain both markdown and html tags to style the text and add l
 * _Italic_: enclose the desired word or paragraph between a single underscore, one at the start, one at the end. E.g., `I am _Italic_` = I am _Italic_.
 * Link: to convert a string to a link enclose the text in square brackets and the url between round parenthesis right after. E.g., `[text acts as link](https://layersofvision.org/)` = [text acts as link](https://layersofvision.org/).
 
-## 5. List of pages with links to edit
+## 6. List of pages with links to edit
 
 Click 'Edit' to change content on any of the pages below.
 

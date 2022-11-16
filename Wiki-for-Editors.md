@@ -85,7 +85,8 @@ Below is a list of all metadata on an artist page with a note on what fields are
 
 When adding content to the front matter attributes:
 
-* make sure there is a blank space between the semicolon after the attribute name and the content. E.g., `workSize: 30 x 30 cm` and **not** `workSize:30 x 30 cm`
+* make sure there is a blank space between the semicolon after the attribute name and the content.
+  E.g., `workSize: 30 x 30 cm` and **NOT** `workSize:30 x 30 cm`
 * avoid semicolon in the content. The semicolon is the separator that identifies the attribute name (e.g., `workSize`) from its value (e.g., `30 x 30 cm`) - If more semicolons are present in the content, the script will break and the page will not be built.
 
 ## 4. Content
